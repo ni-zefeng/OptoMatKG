@@ -23,5 +23,5 @@ The benchmark measures source-system recovery. Split names reflect the original 
 
 - kg/ contains graph utilities, ranking code and ontology documentation. Schema documentation may differ from benchmark/graph.json, which gives the reported snapshot counts including auxiliary edges.
 - scripts/ includes the experimental pipeline, including v5_eval.py. Full execution requires local indexes, model weights, feature arrays and configured paths. Dependency versions are not locked.
-- reconstruction/ contains a newly reconstructed Qwen-Plus protocol. The historical extraction prompt and exact model snapshot are unavailable. Running extract.py without --send performs local input checks only. Review permissions and API charges before sending any text.
+- [construction/](construction/) contains the Qwen-Plus extraction protocol reconstructed from the archived schema. The historical extraction prompt and exact model snapshot are unavailable. Running python construction/extract.py INPUT.json without --send performs local input checks only. Review permissions and API charges before sending any text.
 - The source articles, fused full-text JSON records, credentials, complete graph database and trained artifacts are excluded. Graph counts are not a graph dump. Third-party publications remain subject to their own terms.
