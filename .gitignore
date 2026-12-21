@@ -1,112 +1,14 @@
-# Python
-*.pyc
-*.pyo
-*.pyd
 __pycache__/
-*.db
-*.sqlite3
-*.egg
-*.egg-info/
-dist/
-build/
-*.log
-*.lock
-
-# Jupyter Notebooks
-.ipynb_checkpoints/
-*.ipynb_checkpoints
-
-# VS Code / JetBrains / Cursor
-.vscode/
-.settings/
-.idea/
-.cursor/
-
-# Runtime / local outputs
-outputs/
-*.bak
-*.npy
-*.npz
-*.pkl
-*.pickle
-*.h5
-*.pt
-*.pth
-*.ckpt
-*.bin
-*.safetensors
-
-# Large local artifacts (GitHub 100MB limit)
-kg/embeddings/
-e5-base-v2/
-figures/**/output/
-*.tiff
-*.tif
-
-# Environment
-.env
-.env.local
-.env.*.local
-*.env
+*.py[cod]
+.env*
 .venv/
 venv/
-env/
-ENV/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# MyPy
-.mypy_cache/
-
-# Coverage
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-
-# Pytest
-pytest_cache/
-
-# Data files
-*.csv
-*.dat
-*.db
-
-# Jupyter Notebook Checkpoints
-.ipynb_checkpoints/
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# MacOS
-.DS_Store
-
-# Windows
-Thumbs.db
-Desktop.ini
-
-# Folders / local data
-materials_project_data/
-matweb_data/
-eam_files/
-/.experiment_deps/
-/revision/holdout_v1/features.npy
-/revision/holdout_v1/e5_full.npz
-
-# Local-only assets and unpublished research data
-/.agents/
-/.cursor/
-/bge-reranker-v2-m3/
-/outputs/
-/revision/
-/10.*.json
-/.pytest_cache/
-/tests/modelcompare/results/**
-/tests/evaluation/results/**
-!/tests/evaluation/results/**/
-!/tests/evaluation/results/**/*.py
+.pytest_cache/
+revision/
+kg/embeddings/
+*.R1.*.json
+.idea/
+.vscode/
+*.safetensors
+*.npz
+*.npy

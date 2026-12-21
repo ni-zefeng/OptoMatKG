@@ -1,6 +1,6 @@
 # OptoMatKG
 
-Research code for system-level retrieval and photovoltaic screening in optoelectronic materials. This project originated from [MatSci-LLM-Agents](https://github.com/cakshat/MatSci-LLM-Agents). See [third-party notices](THIRD_PARTY_NOTICES.md) for the upstream license. No project-wide license is granted for original OptoMatKG contributions.
+Research code for system-level retrieval and photovoltaic screening in optoelectronic materials. This repository contains the paper-specific graph, retrieval and screening modules. Research dependencies are listed in requirements.txt. The ranking check uses only the Python standard library.
 
 ## Verify archived rankings locally
 
@@ -21,7 +21,7 @@ The benchmark measures source-system recovery. Split names reflect the original 
 
 ## Contents and limits
 
-- kg/ contains graph utilities, ranking code and ontology documentation. Earlier schema drafts may differ from benchmark/graph.json, which gives the reported snapshot counts including auxiliary edges.
-- scripts/ includes the experimental pipeline, including v5_eval.py. Full execution requires local indexes, model weights, feature arrays and configured paths. The historical requirements.txt covers application dependencies and is not a locked environment for every experiment.
+- kg/ contains graph utilities, ranking code and ontology documentation. Schema documentation may differ from benchmark/graph.json, which gives the reported snapshot counts including auxiliary edges.
+- scripts/ includes the experimental pipeline, including v5_eval.py. Full execution requires local indexes, model weights, feature arrays and configured paths. Dependency versions are not locked.
 - reconstruction/ contains a newly reconstructed Qwen-Plus protocol. The historical extraction prompt and exact model snapshot are unavailable. Running extract.py without --send performs local input checks only. Review permissions and API charges before sending any text.
 - The source articles, fused full-text JSON records, credentials, complete graph database and trained artifacts are excluded. Graph counts are not a graph dump. Third-party publications remain subject to their own terms.

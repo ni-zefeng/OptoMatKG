@@ -1,7 +1,0 @@
-# 非实体材料名（工艺/束源等），导入时跳过 Material 节点。一行一个，# 开头为注释。
-# 可通过 --material-blacklist-file 指定其它文件；--no-material-blacklist 关闭（含本文件）。
-laser beam
-laser
-plasma
-beam
-electron beam

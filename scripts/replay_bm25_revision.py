@@ -6,7 +6,7 @@ from collections import Counter
 from pathlib import Path
 import numpy as np
 from scipy.sparse import csr_matrix
-from tests.evaluation.metrics import normalize_doi
+from kg.benchmark_id import normalize_doi
 
 def tokens(text):
     return re.findall(r'\w+', text.lower())

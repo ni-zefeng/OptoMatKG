@@ -3,7 +3,7 @@ import csv
 import json
 from pathlib import Path
 from collections import Counter
-from tests.evaluation.metrics import normalize_doi
+from kg.benchmark_id import normalize_doi
 
 OUT=Path('revision')
 
