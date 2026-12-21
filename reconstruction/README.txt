@@ -1,0 +1,2 @@
+﻿R1 为重建流程，不能作为历史提示词。python extract.py 文件路径 默认只读检查。确认传输权限和计费后设置 DASHSCOPE_BASE_URL 与 DASHSCOPE_API_KEY，加 --send 调用，可用 --model 指定快照。仅发送 query 及新提示词。输出到执行目录，含短引，不宜直接公开。引文匹配不能代替人工验证。
+The historical extraction used Qwen-Plus according to the authors’ recollection. The original prompt, model snapshot and decoding settings could not be recovered. We reconstructed a separate extraction protocol from the archived output schema. Its prompt does not document the historical run. The retained article text may omit figures, tables or other content from the source publication.

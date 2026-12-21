@@ -1,0 +1,42 @@
+{
+  "composition_mode": "vegard_binary",
+  "vegard_endmembers": [
+    {"formula": "Ge", "band_gap_ev": 0.66},
+    {"formula": "Sn", "band_gap_ev": 0.0}
+  ],
+  "variables": [
+    {
+      "name": "x_sn",
+      "kind": "continuous",
+      "low": 0.15,
+      "high": 0.28,
+      "unit": "fraction",
+      "description": "Sn fraction in Ge1-xSnx absorber"
+    },
+    {
+      "name": "eps_biaxial_percent",
+      "kind": "continuous",
+      "low": -3.5,
+      "high": -0.2,
+      "unit": "%",
+      "description": "Biaxial strain; negative = compressive on Ge substrate"
+    }
+  ],
+  "material_pool": ["Ge", "Sn"],
+  "process_choices": ["MBE"],
+  "bandgap_model": {
+    "type": "strained_vegard",
+    "alloy_variable": "x_sn",
+    "strain_variable": "eps_biaxial_percent",
+    "strain_to_eg_ev_per_percent": -0.08,
+    "bulk_offset_ev": 0.0,
+    "clamp_min_ev": 0.0,
+    "clamp_max_ev": 2.5
+  },
+  "metadata": {
+    "system": "GeSn",
+    "substrate": "Ge",
+    "target_wavelength_nm": 1550,
+    "preset": "gesn_strained_1550nm"
+  }
+}

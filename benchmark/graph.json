@@ -1,0 +1,30 @@
+{
+  "nodes": 2625359,
+  "edges": 3833209,
+  "labels": {
+    "Document": 0,
+    "Device": 0,
+    "Process": 214990,
+    "Structure": 238765,
+    "Property": 810143,
+    "Performance": 347718,
+    "Material": 431620,
+    "Study": 76079,
+    "System": 210619,
+    "Characterization": 135164,
+    "Measurement": 160261
+  },
+  "relations": {
+    "HAS_PROCESS": 214990,
+    "HAS_PROPERTY": 810143,
+    "HAS_PERFORMANCE": 347718,
+    "HAS_STRUCTURE": 238765,
+    "DETERMINES": 447505,
+    "HAS_SYSTEM": 210619,
+    "CONSIST_OF": 431620,
+    "TESTED_BY": 852976,
+    "OBTAINED_WITH": 161369,
+    "ACT_ON": 71192,
+    "HAS_COMPONENT": 46312
+  }
+}

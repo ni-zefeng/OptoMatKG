@@ -1,0 +1,20 @@
+{
+  "pool": "2b5f0b2507b0fab91e23bfbd8dd4232ec77ba0aa09d016c62f4364db929cc464",
+  "v3": "25be1325debfd8676ad567272e88bc90b0730b75ec0ab0414d9b35ead4492130",
+  "gte": "1b720e1776f320901db7ecb6d63bd5bd37870640cff65fcf2dc884b948a255e8",
+  "depths": [
+    50,
+    100,
+    200,
+    500
+  ],
+  "weights": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "seed": 12162026,
+  "criterion": "Maximize validation MRR@10 then Hit@10, then smaller depth then lower V3 weight. Weighted reciprocal ranks with offset 10. Primary contrast against Qwen-only retrieval with same GTE budget. Secondary against GTE alone in V3 pool. No BM25 in pipeline."
+}
