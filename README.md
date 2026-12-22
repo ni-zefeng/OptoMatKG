@@ -2,6 +2,16 @@
 
 Research code for system-level retrieval and photovoltaic screening in optoelectronic materials. This repository contains the paper-specific graph, retrieval and screening modules. Research dependencies are listed in requirements.txt. The ranking check uses only the Python standard library.
 
+## [Search the knowledge graph](framework/README.md)
+
+Download OptoMatKG_CSV.zip from [Figshare](https://doi.org/10.6084/m9.figshare.35452144.v1) into the framework folder. From the repository root run:
+
+    cd framework
+    python build_index.py OptoMatKG_CSV.zip
+    python search.py "GaN photodetector dark current" --material GaN --top 3
+
+The default mode runs locally with Python 3.10+. See the [usage guide](framework/README.md) for numerical filters, interactive queries and optional Qwen3 + LambdaMART + GTE retrieval over the reduced graph.
+
 ## Resources for verification
 
 **Dataset:** [Figshare v1 (DOI 10.6084/m9.figshare.35452144.v1)](https://doi.org/10.6084/m9.figshare.35452144.v1) · [All versions](https://doi.org/10.6084/m9.figshare.35452144) · [Public file inventory](https://api.figshare.com/v2/articles/35452144/versions/1)

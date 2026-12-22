@@ -1,0 +1,6 @@
+*.sqlite
+*.building
+*.npy
+*.tmp
+*.zip
+__pycache__/
