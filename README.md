@@ -10,7 +10,7 @@ Research code for system-level retrieval and photovoltaic screening in optoelect
 |---|---|
 | Source code | [Graph import](kg/import_kg_to_neo4j.py), [retrieval and ranking](scripts/), [screening](kg/card_screening.py) |
 | Ontology | [English release schema](kg/RELEASE_SCHEMA.md), [ontology notes](kg/ONTOLOGY_v3.md), [graph counts](benchmark/graph.json) |
-| Extraction | [Reconstructed prompt](construction/prompt.txt), [Qwen-Plus script](construction/extract.py). The historical prompt and exact API snapshot were not recovered. |
+| Extraction | [Information extraction prompt (v1.1)](construction/prompt.txt), [Qwen-Plus script](construction/extract.py). The historical prompt and exact API snapshot were not recovered. |
 | Retrieval benchmark | [Queries, targets and top-ten IDs](benchmark/queries.csv), [metrics](benchmark/metrics.csv), [protocol](benchmark/protocol.json), [verification script](benchmark/verify.py) |
 | Knowledge graph | On Figshare choose optomatkg.dump for Neo4j or OptoMatKG_CSV.zip for tabular analysis. Both contain 2,625,359 nodes and 3,833,209 relationships across 76,079 study records and 210,619 systems. |
 
@@ -41,5 +41,5 @@ The benchmark measures source-system recovery. Split names reflect the original 
 
 - kg/ contains graph utilities, ranking code and ontology documentation. Schema documentation may differ from benchmark/graph.json, which gives the reported snapshot counts including auxiliary edges.
 - scripts/ includes the experimental pipeline, including v5_eval.py. Full execution requires local indexes, model weights, feature arrays and configured paths. Dependency versions are not locked.
-- [construction/](construction/) contains the Qwen-Plus extraction protocol reconstructed from the archived schema. The historical extraction prompt and exact model snapshot are unavailable. Running python construction/extract.py INPUT.json without --send performs local input checks only. Review permissions and API charges before sending any text.
+- [construction/](construction/) contains the Qwen-Plus extraction protocol for new runs based on the archived JSON schema. The historical extraction prompt and exact model snapshot are unavailable. Running python construction/extract.py INPUT.json without --send performs local input checks only. Review permissions and API charges before sending any text.
 - The Figshare release preserves the topology with selected attributes. Source articles, full-text JSON records, credentials, unfiltered database and trained artifacts are excluded. Third-party publications remain subject to their own terms.
