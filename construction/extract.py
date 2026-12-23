@@ -9,7 +9,7 @@ q=json.loads(a.file.read_text(encoding="utf-8-sig"))["query"]
 assert isinstance(q,str) and q.strip()
 prompt=Path(__file__).with_name("prompt.txt").read_text(encoding="utf-8-sig")
 sha=lambda x:hashlib.sha256(x.encode()).hexdigest()
-meta=dict(protocol="OptoMatKG-extraction-v1.1",requested_model=a.model,text_chars=len(q),text_sha256=sha(q),prompt_sha256=sha(prompt),temperature=0)
+meta=dict(protocol="OptoMatKG-extraction-v1.2",requested_model=a.model,text_chars=len(q),text_sha256=sha(q),prompt_sha256=sha(prompt),temperature=0)
 print(meta)
 if not a.send:raise SystemExit()
 base=os.environ["DASHSCOPE_BASE_URL"].rstrip("/")
@@ -28,4 +28,4 @@ for i,x in enumerate(s["investigated_systems"]):
  for j,m in enumerate(x["performance_metrics"]+[v for comp in x["components"] for v in comp["properties"]]):
   if not m.get("evidence_quote") or m["evidence_quote"] not in q:issues.append([i,j])
 meta.update(returned_model=res.get("model"),request_id=res.get("id"),usage=res.get("usage"),utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),quote_issues=issues)
-with Path(a.file.stem+".v1.1."+os.urandom(4).hex()+".json").open("x",encoding="utf8") as f:json.dump(dict(metadata=meta,content=obj),f,ensure_ascii=False,indent=2)
+with Path(a.file.stem+".v1.2."+os.urandom(4).hex()+".json").open("x",encoding="utf8") as f:json.dump(dict(metadata=meta,content=obj),f,ensure_ascii=False,indent=2)

@@ -20,7 +20,7 @@ The default mode runs locally with Python 3.10+. See the [usage guide](framework
 |---|---|
 | Source code | [Graph import](kg/import_kg_to_neo4j.py), [retrieval and ranking](scripts/), [screening](kg/card_screening.py) |
 | Ontology | [English release schema](kg/RELEASE_SCHEMA.md), [ontology notes](kg/ONTOLOGY_v3.md), [graph counts](benchmark/graph.json) |
-| Extraction | [Information extraction prompt (v1.1)](construction/prompt.txt), [Qwen-Plus script](construction/extract.py). The historical prompt and exact API snapshot were not recovered. |
+| Extraction | [Information extraction prompt (v1.2)](construction/prompt.txt), [Qwen-Plus script](construction/extract.py). The historical prompt and exact API snapshot were not recovered. |
 | Retrieval benchmark | [Queries, targets and top-ten IDs](benchmark/queries.csv), [metrics](benchmark/metrics.csv), [protocol](benchmark/protocol.json), [verification script](benchmark/verify.py) |
 | Knowledge graph | On Figshare choose optomatkg.dump for Neo4j or OptoMatKG_CSV.zip for tabular analysis. Both contain 2,625,359 nodes and 3,833,209 relationships across 76,079 study records and 210,619 systems. |
 
